@@ -1,4 +1,4 @@
-# Casters Gauntlet Additions
+# Caster's Gauntlet Additions
 
 An addon for **Caster's Gauntlet** (itself an addon for Thaumaturge) on NeoForge 1.21.1.
 
