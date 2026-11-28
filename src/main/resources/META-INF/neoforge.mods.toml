@@ -6,6 +6,7 @@ license="MIT"
 modId="classic_gauntlet"
 version="${mod_version}"
 displayName="Classic Gauntlet"
+logoFile="logo.png"
 authors="kazakhpox"
 description='''Addon for Caster's Gauntlet: Thaumcraft 6 style look and powered gauntlets running on FE/RF, Create compressed air and Botania mana.'''
 
