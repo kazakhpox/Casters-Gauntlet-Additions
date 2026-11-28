@@ -40,13 +40,13 @@ for y in range(g.height):
                     and region(xx, yy) == region(x, y)
             v = 0.62 + lum * 0.2
             if not metal(x, y - 1) or not metal(x - 1, y):
-                v = 0.95                                        # lit edge
+                v = 0.88                                        # lit edge
             if not metal(x, y + 1) or not metal(x + 1, y):
-                v = 0.38                                        # shadowed edge
+                v = 0.56                                        # soft shadowed edge
             if not metal(x - 1, y - 1) and not metal(x - 1, y) and not metal(x, y - 1):
                 v = 1.0                                         # specular corner
             if lum < 0.35 and metal(x, y - 1) and metal(x, y + 1):
-                v = 0.22                                        # recess inside the setting
+                v = 0.40                                        # recess inside the setting
         c = max(0, min(255, int(v * 255)))
         out.putpixel((x, y), (c, c, c, a))
 dst = os.path.join(res, 'assets/casters_gauntlet/textures/item')
