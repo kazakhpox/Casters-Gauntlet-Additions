@@ -27,13 +27,17 @@ import org.joml.Matrix4f;
 import org.joml.Vector3f;
 
 /**
- * Draws Create Thaumaturgy's wrench focus springing out of the focus setting on the back of a
- * Caster's Gauntlet, with gauntlet-specific animations: {@code summon} when the gauntlet is
+ * Draws Create Thaumaturgy's wrench focus held in front of the fist of a Caster's Gauntlet, with gauntlet-specific animations: {@code summon} when the gauntlet is
  * raised, a looping {@code hover}, and {@code snap} whenever the wrench is used.
  */
 public final class GauntletWrench {
-    /** Focus face centre on the gauntlet model, in model pixels (see PulsingFocusRenderer FOCUS_BOX). */
-    private static final float FOCUS_X = 8f, FOCUS_Y = 4.5f, FOCUS_Z = 10.75f;
+    /**
+     * Anchor in front of the fist, in gauntlet model pixels. The arm enters the gauntlet at the top
+     * (y = 6) and the knuckles face down (y = 0), so "in front of the hand" is below y = 0.
+     */
+    private static final float ANCHOR_X = 8f, ANCHOR_Y = -0.5f, ANCHOR_Z = 8f;
+    /** Rotation of the scene's "up" axis: 180 degrees around X points it forward, out of the fist. */
+    private static final float PITCH = 180f;
     /** Scene height of the wand focus top: the wrench grows from here. */
     private static final float SCENE_BASE_Y = 23f;
     private static final float SCALE = 0.55f;
@@ -120,8 +124,8 @@ public final class GauntletWrench {
 
         Matrix4f[] bones = scene.pose(playing);
         pose.pushPose();
-        pose.translate(FOCUS_X / 16f, FOCUS_Y / 16f, FOCUS_Z / 16f);
-        pose.mulPose(Axis.XP.rotationDegrees(90f)); // scene "up" points out of the back of the hand
+        pose.translate(ANCHOR_X / 16f, ANCHOR_Y / 16f, ANCHOR_Z / 16f);
+        pose.mulPose(Axis.XP.rotationDegrees(PITCH)); // scene "up" points forward, out of the fist
         pose.scale(SCALE / 16f, SCALE / 16f, SCALE / 16f);
         pose.translate(0f, -SCENE_BASE_Y, 0f);
         for (int b = 0; b < scene.bones.length; b++) {
