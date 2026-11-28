@@ -25,10 +25,30 @@ neoForge {
     mods {
         "${mod_id}" { sourceSet(sourceSets.main) }
     }
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            systemProperty 'forge.logging.console.level', 'debug'
+        }
+    }
+}
+
+// Put the jars of Thaumaturge, Caster's Gauntlet (and optionally Create, Botania + their
+// dependencies) into the libs/ folder: they are loaded as mods by runClient / runServer only.
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
 }
 
 dependencies {
     compileOnly sourceSets.stubs.output
+    localRuntime fileTree(dir: 'libs', include: '*.jar')
 }
 
 processResources {

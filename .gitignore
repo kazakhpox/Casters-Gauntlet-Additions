@@ -5,3 +5,4 @@ out/
 *.iml
 .idea/
 /classic_gauntlet-*.jar
+libs/*.jar
