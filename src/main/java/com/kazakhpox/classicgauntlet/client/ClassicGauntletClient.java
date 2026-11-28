@@ -29,14 +29,15 @@ import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 public final class ClassicGauntletClient {
     /** Thaumcraft 6 caster's gauntlet leather. */
     public static final int CLASSIC_LEATHER = 0xFF6E3A4A;
-    private static final int DEFAULT_METAL = -10857119;
+    private static final int DEFAULT_METAL = 0xFFDCDCDC;
+    /** Fitting tints sampled from the matching ingot textures (vanilla / Thaumaturge). */
     private static final Map<String, Integer> METAL_COLORS = Map.of(
-            "iron", -10857119,
-            "copper", -5288657,
-            "silver", -5192488,
-            "gold", -2320877,
-            "thaumium", -11911823,
-            "void", -13625521);
+            "iron", 0xFFDCDCDC,
+            "copper", 0xFFE77C56,
+            "silver", 0xFFB4CCE2,
+            "gold", 0xFFFFD23C,
+            "thaumium", 0xFF8C7CC4,
+            "void", 0xFF4A2A70);
 
     private ClassicGauntletClient() {}
 
