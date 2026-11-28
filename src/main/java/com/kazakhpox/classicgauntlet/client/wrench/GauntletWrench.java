@@ -137,6 +137,11 @@ public final class GauntletWrench {
                 continue;
             }
             pose.pushPose();
+            if (scene.under(b, "mirror")) {
+                // The model puts the portal at -Z, between the player and the wrench;
+                // swing it round the wrench axis to the far side so it no longer hides the animation.
+                pose.mulPose(Axis.YP.rotationDegrees(180f));
+            }
             pose.mulPose(bones[b]);
             PoseStack.Pose last = pose.last();
             for (GauntletWrenchScene.Quad q : bone.quads()) {
