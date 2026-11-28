@@ -39,7 +39,7 @@ public final class GauntletWrench {
     /** Rotation of the scene's "up" axis: 180 degrees around X points it forward, out of the fist. */
     private static final float PITCH = 180f;
     /** Turn around the wrench's own long axis so its face looks at the player. */
-    private static final float YAW = 135f; // 180 = facing the player, -45 = turned counter-clockwise as the player sees it
+    private static final float YAW = 225f; // 180 = facing the player, +45 = turned counter-clockwise as the player sees it
     /** Scene height of the wand focus top: the wrench grows from here. */
     private static final float SCENE_BASE_Y = 23f;
     private static final float SCALE = 0.55f;
