@@ -38,6 +38,8 @@ public final class GauntletWrench {
     private static final float ANCHOR_X = 8f, ANCHOR_Y = -0.5f, ANCHOR_Z = 8f;
     /** Rotation of the scene's "up" axis: 180 degrees around X points it forward, out of the fist. */
     private static final float PITCH = 180f;
+    /** Turn around the wrench's own long axis so its face looks at the player. */
+    private static final float YAW = 180f;
     /** Scene height of the wand focus top: the wrench grows from here. */
     private static final float SCENE_BASE_Y = 23f;
     private static final float SCALE = 0.55f;
@@ -126,6 +128,7 @@ public final class GauntletWrench {
         pose.pushPose();
         pose.translate(ANCHOR_X / 16f, ANCHOR_Y / 16f, ANCHOR_Z / 16f);
         pose.mulPose(Axis.XP.rotationDegrees(PITCH)); // scene "up" points forward, out of the fist
+        pose.mulPose(Axis.YP.rotationDegrees(YAW)); // face the player, not away from them
         pose.scale(SCALE / 16f, SCALE / 16f, SCALE / 16f);
         pose.translate(0f, -SCENE_BASE_Y, 0f);
         for (int b = 0; b < scene.bones.length; b++) {
