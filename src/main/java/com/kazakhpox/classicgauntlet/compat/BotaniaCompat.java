@@ -9,8 +9,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.neoforged.neoforge.capabilities.ItemCapability;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import vazkii.botania.api.mana.ManaItem;
-import vazkii.botania.api.mana.ManaItemHandler;
+import velrondevs.botania.api.mana.ManaItem;
+import velrondevs.botania.api.mana.ManaItemHandler;
 
 /**
  * Botania integration: the mana gauntlet exposes its buffer as a {@link ManaItem} so a mana pool

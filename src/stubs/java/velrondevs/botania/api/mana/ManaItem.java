@@ -1,4 +1,4 @@
-package vazkii.botania.api.mana;
+package velrondevs.botania.api.mana;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 /** Union of the old (1.20) and new (1.21) Botania ManaItem method names; compile-only stub. */

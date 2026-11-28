@@ -1,12 +1,12 @@
 {
-  "category": "casters_gauntlet:casters_gauntlet",
+  "category": "classic_gauntlet:classic_gauntlet",
   "name": "research.classic_gauntlet.inlay_flux.title",
   "parents": [
-    "casters_gauntlet:inlay_silverwood",
+    "casters_gauntlet:base_casters_gauntlet",
     "thaumaturge:infusion"
   ],
-  "column": -7,
-  "row": 5,
+  "column": -2,
+  "row": 0,
   "icons": [
     "classic_gauntlet:magic_circuit_inlay_flux"
   ],
@@ -16,8 +16,8 @@
       "required_knowledge": [
         {
           "type": "theory",
-          "category": "casters_gauntlet:casters_gauntlet",
-          "amount": 2
+          "category": "classic_gauntlet:classic_gauntlet",
+          "amount": 1
         }
       ]
     },

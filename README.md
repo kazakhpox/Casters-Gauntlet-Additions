@@ -19,7 +19,7 @@
 
 - NeoForge 21.1.265+, Minecraft 1.21.1
 - Thaumaturge 1.1.1+, Caster's Gauntlet 1.3.0+
-- необязательно: Create 6.0.1+, Botania (проверялось по API Botania Revived / Botania 1.21.1)
+- необязательно: Create 6.0.1+ (проверено API 6.0.10), Botania Revived 2.0.4+
 
 ## Сборка
 

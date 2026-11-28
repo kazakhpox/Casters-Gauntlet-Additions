@@ -15,6 +15,11 @@ import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.core.Registry;
+import net.minecraft.network.chat.Component;
+import com.leclowndu93150.thaumaturge.api.wands.WandCap;
+import com.leclowndu93150.thaumaturge.content.wands.ItemWand;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.neoforged.bus.api.IEventBus;
@@ -23,7 +28,6 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.energy.ComponentEnergyStorage;
-import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -37,8 +41,6 @@ public final class ClassicGauntlet {
 
     public static final ResourceLocation GAUNTLET_ID =
             ResourceLocation.fromNamespaceAndPath("casters_gauntlet", "casters_gauntlet_basic");
-    public static final ResourceKey<CreativeModeTab> GAUNTLET_TAB = ResourceKey.create(
-            Registries.CREATIVE_MODE_TAB, ResourceLocation.fromNamespaceAndPath("casters_gauntlet", "casters_gauntlet"));
 
     public static final DeferredRegister.DataComponents COMPONENTS =
             DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, MODID);
@@ -50,6 +52,46 @@ public final class ClassicGauntlet {
 
     public static final Map<PowerSource, DeferredHolder<WandRod, WandRod>> RODS_BY_SOURCE = new EnumMap<>(PowerSource.class);
     public static final Map<PowerSource, DeferredItem<GauntletRodItem>> INLAYS = new EnumMap<>(PowerSource.class);
+
+    public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("classic_gauntlet", () ->
+            CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.classic_gauntlet"))
+                    .icon(() -> gauntletStack(PowerSource.MANA, "gold", false))
+                    .displayItems((params, out) -> {
+                        for (PowerSource source : PowerSource.values()) {
+                            out.accept(INLAYS.get(source).get());
+                        }
+                        for (String cap : new String[] {"gold", "thaumium", "void"}) {
+                            for (PowerSource source : PowerSource.values()) {
+                                ItemStack stack = gauntletStack(source, cap, true);
+                                if (!stack.isEmpty()) {
+                                    out.accept(stack);
+                                }
+                            }
+                        }
+                    })
+                    .build());
+
+    /** A gauntlet built from the given Caster's Gauntlet cap and our powered inlay. */
+    @SuppressWarnings("unchecked")
+    public static ItemStack gauntletStack(PowerSource source, String capPath, boolean charged) {
+        try {
+            Registry<WandCap> caps = (Registry<WandCap>) BuiltInRegistries.REGISTRY.get(WandCap.REGISTRY_KEY.location());
+            WandCap cap = caps == null ? null : caps.get(ResourceLocation.fromNamespaceAndPath("casters_gauntlet", capPath));
+            if (cap == null || gauntletItem() == Items.AIR) {
+                return new ItemStack(INLAYS.get(source).get());
+            }
+            ItemStack stack = ItemWand.create(gauntletItem(), cap, RODS_BY_SOURCE.get(source).get(), false);
+            if (charged) {
+                GauntletCharge.set(stack, source.bufferSize());
+            }
+            return stack;
+        } catch (RuntimeException | LinkageError e) {
+            LOGGER.warn("Could not build {} gauntlet", source.id, e);
+            return new ItemStack(INLAYS.get(source).get());
+        }
+    }
 
     static {
         rod(PowerSource.FLUX, "quartz", null);
@@ -94,8 +136,8 @@ public final class ClassicGauntlet {
         COMPONENTS.register(modBus);
         RODS.register(modBus);
         ITEMS.register(modBus);
+        TABS.register(modBus);
         modBus.addListener(this::registerCapabilities);
-        modBus.addListener(this::buildTabs);
     }
 
     private void registerCapabilities(RegisterCapabilitiesEvent event) {
@@ -120,9 +162,4 @@ public final class ClassicGauntlet {
         }
     }
 
-    private void buildTabs(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey().equals(GAUNTLET_TAB)) {
-            INLAYS.values().forEach(event::accept);
-        }
-    }
 }

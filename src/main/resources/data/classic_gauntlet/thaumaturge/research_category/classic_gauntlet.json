@@ -1,0 +1,29 @@
+{
+  "background": "thaumaturge:textures/gui/gui_research_back_2.png",
+  "overlay_background": "thaumaturge:textures/gui/gui_research_back_over.png",
+  "icon": "classic_gauntlet:textures/research/cat_classic_gauntlet.png",
+  "index": 8,
+  "required_research": "thaumaturge:base_auromancy",
+  "formula": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 5
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-package vazkii.botania.api.mana;
+package velrondevs.botania.api.mana;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 public interface ManaItemHandler {
