@@ -138,6 +138,9 @@ public final class ClassicGauntlet {
         ITEMS.register(modBus);
         TABS.register(modBus);
         modBus.addListener(this::registerCapabilities);
+        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
+            com.kazakhpox.classicgauntlet.client.wrench.GauntletWrench.init(modBus);
+        }
     }
 
     private void registerCapabilities(RegisterCapabilitiesEvent event) {

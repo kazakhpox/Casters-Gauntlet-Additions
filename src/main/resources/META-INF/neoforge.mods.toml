@@ -51,3 +51,13 @@ description='''Addon for Caster's Gauntlet: Thaumcraft 6 style look and powered 
     versionRange="*"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.classic_gauntlet]]
+    modId="create_thaumaturgy"
+    type="optional"
+    versionRange="[0.16.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mixins]]
+config="classic_gauntlet.mixins.json"
