@@ -1,0 +1,40 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = 'classic_gauntlet-1.21.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Compile-only API stubs for Thaumaturge, Caster's Gauntlet, Create and Botania.
+// They mirror the real signatures and are NOT packaged into the jar.
+sourceSets {
+    stubs
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+    addModdingDependenciesTo(sourceSets.stubs)
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+dependencies {
+    compileOnly sourceSets.stubs.output
+}
+
+processResources {
+    def props = [mod_version: mod_version, neo_version: neo_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,0 +1,21 @@
+{
+  "item.classic_gauntlet.magic_circuit_inlay_flux": "Энергетическая магическая схема",
+  "item.classic_gauntlet.magic_circuit_inlay_pneumatic": "Пневматическая магическая схема",
+  "item.classic_gauntlet.magic_circuit_inlay_mana": "Мановая магическая схема",
+  "tooltip.classic_gauntlet.charge": "Заряд: %s / %s %s",
+  "tooltip.classic_gauntlet.unit.FE": "FE",
+  "tooltip.classic_gauntlet.unit.air": "возд.",
+  "tooltip.classic_gauntlet.unit.mana": "маны",
+  "tooltip.classic_gauntlet.hint.flux": "Заряжается в любом зарядном устройстве FE/RF. 1000 FE за 1 вис.",
+  "tooltip.classic_gauntlet.hint.pneumatic": "Берёт сжатый воздух из надетого баллона. 2 ед. воздуха за 1 вис.",
+  "tooltip.classic_gauntlet.hint.mana": "Заряжается в бассейне маны, берёт ману из планшетов и колец маны. 100 маны за 1 вис.",
+  "research.classic_gauntlet.inlay_flux.title": "Энергетическая схема",
+  "research.classic_gauntlet.inlay_flux.stage_0": "Редстоун проводит ток так же, как магическая схема проводит вис. Возможно, перчатка сможет сжигать чистую энергию, вовсе не обращаясь к ауре.",
+  "research.classic_gauntlet.inlay_flux.stage_1": "Получилось! Энергетическая схема при сотворении заклинаний превращает накопленную энергию (FE/RF) прямо в вис: 1 вис за каждые 1000 FE. Висом её не зарядить, зато подойдёт любое зарядное устройство.",
+  "research.classic_gauntlet.inlay_pneumatic.title": "Пневматическая схема",
+  "research.classic_gauntlet.inlay_pneumatic.stage_0": "Воздух — самый основной из первичных аспектов. Сжатый в латунном баллоне, он должен быть достаточно плотным, чтобы питать фокус.",
+  "research.classic_gauntlet.inlay_pneumatic.stage_1": "Пневматическая схема хранит небольшой запас сжатого воздуха и пополняет его из баллона у меня на спине. Каждый вис стоит 2 единицы воздуха.",
+  "research.classic_gauntlet.inlay_mana.title": "Мановая схема",
+  "research.classic_gauntlet.inlay_mana.stage_0": "Ботаники Альфхейма говорят о мане — родственнице виса, которую дают живые цветы. Схема из живого дерева должна её удерживать.",
+  "research.classic_gauntlet.inlay_mana.stage_1": "Мановая схема хранит собственный запас маны, который пополняется, если положить перчатку в бассейн маны. Когда запас кончается, она берёт ману из планшетов и колец маны в инвентаре. Каждый вис стоит 100 маны."
+}

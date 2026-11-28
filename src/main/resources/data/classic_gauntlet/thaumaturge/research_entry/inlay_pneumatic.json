@@ -1,0 +1,58 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.classic_gauntlet.inlay_pneumatic.title",
+  "parents": [
+    "casters_gauntlet:inlay_silverwood",
+    "thaumaturge:infusion"
+  ],
+  "column": -6,
+  "row": 5,
+  "icons": [
+    "classic_gauntlet:magic_circuit_inlay_pneumatic"
+  ],
+  "stages": [
+    {
+      "text": "research.classic_gauntlet.inlay_pneumatic.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "text": "research.classic_gauntlet.inlay_pneumatic.stage_1",
+      "recipes": [
+        "classic_gauntlet:magic_circuit_inlay/pneumatic",
+        "classic_gauntlet:gauntlet/iron_pneumatic",
+        "classic_gauntlet:gauntlet/copper_pneumatic",
+        "classic_gauntlet:gauntlet/gold_pneumatic",
+        "classic_gauntlet:gauntlet/silver_pneumatic",
+        "classic_gauntlet:gauntlet/thaumium_pneumatic",
+        "classic_gauntlet:gauntlet/void_metal_pneumatic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 2
+    }
+  ],
+  "complexity": 3
+}

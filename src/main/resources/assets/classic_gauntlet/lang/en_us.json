@@ -1,0 +1,21 @@
+{
+  "item.classic_gauntlet.magic_circuit_inlay_flux": "Flux Magic Circuit Inlay",
+  "item.classic_gauntlet.magic_circuit_inlay_pneumatic": "Pneumatic Magic Circuit Inlay",
+  "item.classic_gauntlet.magic_circuit_inlay_mana": "Mana Magic Circuit Inlay",
+  "tooltip.classic_gauntlet.charge": "Charge: %s / %s %s",
+  "tooltip.classic_gauntlet.unit.FE": "FE",
+  "tooltip.classic_gauntlet.unit.air": "air",
+  "tooltip.classic_gauntlet.unit.mana": "mana",
+  "tooltip.classic_gauntlet.hint.flux": "Charge in any FE/RF charger. Spends 1000 FE per vis.",
+  "tooltip.classic_gauntlet.hint.pneumatic": "Draws compressed air from a worn backtank. Spends 2 air per vis.",
+  "tooltip.classic_gauntlet.hint.mana": "Charge on a mana pool; draws from mana tablets and rings. Spends 100 mana per vis.",
+  "research.classic_gauntlet.inlay_flux.title": "Flux Circuit Inlay",
+  "research.classic_gauntlet.inlay_flux.stage_0": "Redstone carries a current much like vis flows through a circuit inlay. Perhaps a gauntlet could be made to burn raw energy instead of drawing on the aura at all.",
+  "research.classic_gauntlet.inlay_flux.stage_1": "Success! The flux inlay converts stored energy (FE/RF) directly into vis as I cast: one vis for every 1000 FE. It cannot be charged with vis, but any energy charger will refill it.",
+  "research.classic_gauntlet.inlay_pneumatic.title": "Pneumatic Circuit Inlay",
+  "research.classic_gauntlet.inlay_pneumatic.stage_0": "Air is the most fundamental of the primals. Pressed into a brass tank, it should be dense enough to drive a focus by itself.",
+  "research.classic_gauntlet.inlay_pneumatic.stage_1": "The pneumatic inlay keeps a small reservoir of compressed air and tops it up from a backtank I wear. Each vis costs two units of air.",
+  "research.classic_gauntlet.inlay_mana.title": "Mana Circuit Inlay",
+  "research.classic_gauntlet.inlay_mana.stage_0": "The botanists of Alfheim speak of mana, a cousin of vis drawn from living flowers. A livingwood circuit should be able to hold it.",
+  "research.classic_gauntlet.inlay_mana.stage_1": "The mana inlay holds its own store of mana, refilled by resting the gauntlet on a mana pool. When it runs low it draws from mana tablets and mana rings I carry. Each vis costs 100 mana."
+}

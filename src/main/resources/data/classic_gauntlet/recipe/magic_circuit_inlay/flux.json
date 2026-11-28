@@ -1,0 +1,44 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "catalyst": {
+    "tag": "c:storage_blocks/redstone"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "classic_gauntlet:inlay_flux"
+  },
+  "result": {
+    "id": "classic_gauntlet:magic_circuit_inlay_flux"
+  }
+}

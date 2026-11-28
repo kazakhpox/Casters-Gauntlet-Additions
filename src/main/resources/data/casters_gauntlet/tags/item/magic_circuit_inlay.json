@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "classic_gauntlet:magic_circuit_inlay_flux",
+    "classic_gauntlet:magic_circuit_inlay_pneumatic",
+    "classic_gauntlet:magic_circuit_inlay_mana"
+  ]
+}

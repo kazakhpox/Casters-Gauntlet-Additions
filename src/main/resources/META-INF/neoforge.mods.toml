@@ -1,0 +1,53 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="classic_gauntlet"
+version="${mod_version}"
+displayName="Classic Gauntlet"
+authors="kazakhpox"
+description='''Addon for Caster's Gauntlet: Thaumcraft 6 style look and powered gauntlets running on FE/RF, Create compressed air and Botania mana.'''
+
+[[dependencies.classic_gauntlet]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.238,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.classic_gauntlet]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.classic_gauntlet]]
+    modId="thaumaturge"
+    type="required"
+    versionRange="[1.1.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# AFTER so our textures override Caster's Gauntlet's
+[[dependencies.classic_gauntlet]]
+    modId="casters_gauntlet"
+    type="required"
+    versionRange="[1.3.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.classic_gauntlet]]
+    modId="create"
+    type="optional"
+    versionRange="[6.0.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.classic_gauntlet]]
+    modId="botania"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

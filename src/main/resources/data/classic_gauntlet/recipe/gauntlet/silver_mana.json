@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    {
+      "item": "casters_gauntlet:focus_setting_silver"
+    },
+    {
+      "item": "casters_gauntlet:finger_caps_silver"
+    },
+    {
+      "item": "classic_gauntlet:magic_circuit_inlay_mana"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ],
+  "research": {
+    "entry": "classic_gauntlet:inlay_mana"
+  },
+  "result": {
+    "id": "casters_gauntlet:casters_gauntlet_basic",
+    "count": 1,
+    "components": {
+      "thaumaturge:wand_parts": {
+        "cap": "casters_gauntlet:silver",
+        "rod": "classic_gauntlet:mana"
+      }
+    }
+  },
+  "vis": 216
+}

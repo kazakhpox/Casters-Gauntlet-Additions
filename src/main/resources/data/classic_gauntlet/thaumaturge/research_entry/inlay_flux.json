@@ -1,0 +1,52 @@
+{
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.classic_gauntlet.inlay_flux.title",
+  "parents": [
+    "casters_gauntlet:inlay_silverwood",
+    "thaumaturge:infusion"
+  ],
+  "column": -7,
+  "row": 5,
+  "icons": [
+    "classic_gauntlet:magic_circuit_inlay_flux"
+  ],
+  "stages": [
+    {
+      "text": "research.classic_gauntlet.inlay_flux.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "text": "research.classic_gauntlet.inlay_flux.stage_1",
+      "recipes": [
+        "classic_gauntlet:magic_circuit_inlay/flux",
+        "classic_gauntlet:gauntlet/iron_flux",
+        "classic_gauntlet:gauntlet/copper_flux",
+        "classic_gauntlet:gauntlet/gold_flux",
+        "classic_gauntlet:gauntlet/silver_flux",
+        "classic_gauntlet:gauntlet/thaumium_flux",
+        "classic_gauntlet:gauntlet/void_metal_flux"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 2
+    }
+  ],
+  "complexity": 3
+}

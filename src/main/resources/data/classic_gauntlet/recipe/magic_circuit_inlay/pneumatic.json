@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "create:copper_backtank"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "tag": "c:ingots/brass"
+    },
+    {
+      "item": "create:propeller"
+    },
+    {
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "classic_gauntlet:inlay_pneumatic"
+  },
+  "result": {
+    "id": "classic_gauntlet:magic_circuit_inlay_pneumatic"
+  }
+}
