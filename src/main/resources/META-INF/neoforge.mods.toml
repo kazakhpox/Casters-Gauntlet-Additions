@@ -12,7 +12,7 @@ description='''Addon for Caster's Gauntlet: Thaumcraft 6 style look and powered 
 [[dependencies.classic_gauntlet]]
     modId="neoforge"
     type="required"
-    versionRange="[21.1.238,)"
+    versionRange="[21.1.265,)"
     ordering="NONE"
     side="BOTH"
 
